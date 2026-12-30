@@ -1,0 +1,63 @@
+# ============================================================
+# .gitignore — Đề tài 30: Nhận dạng chữ trong ảnh tài liệu (OCR)
+# Nguyên tắc: KHÔNG đẩy ảnh dataset gốc, trọng số nặng, video & file rác Office!
+# ============================================================
+
+# 1. Dataset ảnh gốc & thư mục tạm (chia sẻ qua Google Drive chung)
+data/icdar2015/
+data/custom_docs/
+data/raw/
+data/tmp/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# 2. Trọng số mô hình (Model weights) & cache học sâu
+weights/
+models/
+checkpoints/
+.EasyOCR/
+*.pth
+*.pt
+*.pb
+*.onnx
+*.h5
+*.ckpt
+*.bin
+
+# 3. Video demo & video vấn đáp (nộp qua Google Drive)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# 4. Môi trường Python & file biên dịch tạm
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# 5. File khóa tạm của Microsoft Office (Word / Excel) & rác hệ điều hành
+~$*.docx
+~$*.doc
+~$*.xlsx
+~$*.pptx
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 6. File debug tạm (chỉ giữ hình/bảng chính thức đặt tên Hinh_* và Bang_* trong outputs/)
+outputs/tmp/
+outputs/debug/
+*.log
